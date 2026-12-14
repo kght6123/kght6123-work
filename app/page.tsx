@@ -36,6 +36,8 @@ export default function Home() {
             <p className="py-6">
               Webフロントエンドの開発が好きな二児の父です。最近は、TypeScriptやReact、Next.js、Tailwind
               CSSなどを中心に使っています。
+              {/* JSXでは、タグの間に直接書いた文字はそのまま画面に出る文章（テキスト）になります。行をまたいで書いても、JSXは行と行の間の改行を取り除くので、前の文とスペースなしでつながります。どちらの文も同じ <p> の中にあるので、1つの段落として表示されます。（この行のように波かっこ＋スラッシュとアスタリスクで囲んだ部分は、画面に出ないJSXのコメントです。） */}
+              また、Claude CodeなどAIコーディングエージェント向けのツール（Agent Skills、ターミナルツール、コードレビューの仕組み）も作っています。
               {/* UI/UXのデザインも行いますし、JavaやNode.js、TypeScriptなどのバックエンドの開発も行います。 */}
             </p>
             <div className="chat chat-start">
@@ -308,6 +310,55 @@ export default function Home() {
             </div>
           </div>
         </div>
+        {/* ここから商業版のカードです。この行のように波かっこ＋スラッシュとアスタリスクで囲んだものはJSXのコメントで、画面には出ません。 */}
+        {/* <div> は箱を作るタグです。className="..." はCSSのクラス名を指定する属性で、HTMLの class と同じ役割です（class はJavaScriptの予約語なので、JSXでは className と書きます）。card や bg-base-300 は daisyUI と Tailwind CSS のクラスです。 */}
+        <div className="card bg-base-300 shadow-xl lg:card-side">
+          {/* 表紙画像の figure は置かず、文章の箱だけを入れます。className はクラス名の指定です。 */}
+          <div className="card-body">
+            {/* <h2> は見出しのタグです。開始タグと終了タグの間の文字が見出しとして表示されます。 */}
+            <h2 className="card-title">Tailwind CSS まとめ（商業版）</h2>
+            {/* 小さなラベル（バッジ）の箱。className でクラス指定。 */}
+            <div className="badge badge-secondary">技術の泉シリーズ</div>
+            {/* <p> は段落のタグ。className でクラス指定。 */}
+            <p className="text-sm">
+              {/* タグの間に書いた文字は、そのまま文章として表示。 */}
+              技術書典で頒布した同人誌「Tailwind CSS まとめ」の商業版です。インプレスR&Dの技術の泉シリーズとして、カラー製本で刊行されました。
+              {/* 下の </p> で段落を閉じます。 */}
+            </p>
+            {/* ボタンを並べる箱。className でクラス指定。 */}
+            <div className="card-actions justify-end">
+              {/* <a> はリンクのタグです。属性が長いので複数行に分けて書き、下の > の行で開始タグが終わります。 */}
+              <a
+                /* href="..." はリンク先のURLを指定する属性で、押すとこのURLへ移動します。 */
+                href="https://www.amazon.co.jp/dp/4295600237/"
+                /* className でボタンの見た目を指定（btn は daisyUI のボタン）。 */
+                className="btn btn-neutral btn-outline btn-xs"
+                /* target="_blank" は、リンクを新しいタブで開くための指定です。 */
+                target="_blank"
+              >
+                {/* 波かっこで linkIcon を囲むと、JavaScriptの値をJSXの中に埋め込めます。ここでは関数の最初で作った外部リンクのアイコン（SVG）を出し、続く文字がボタンの文字になります。 */}
+                {linkIcon}Amazon
+                {/* 下の </a> でリンクを閉じます。 */}
+              </a>
+              {/* 2つ目のリンク。書き方は上と同じ。 */}
+              <a
+                /* リンク先のURL */
+                href="https://github.com/kght6123/irdtechbook-tailwind-css-matome-samplecode"
+                /* ボタンのクラス */
+                className="btn btn-neutral btn-outline btn-xs"
+                /* 新しいタブで開く */
+                target="_blank"
+              >
+                {/* アイコンを埋め込み＋ボタンの文字 */}
+                {linkIcon}サンプルコード・正誤表
+                {/* リンクを閉じる */}
+              </a>
+              {/* 下の </div> でボタンの箱を閉じます。 */}
+            </div>
+            {/* 文章の箱を閉じる */}
+          </div>
+          {/* カード全体を閉じる */}
+        </div>
         <div className="card bg-base-300 shadow-xl lg:card-side">
           <figure>
             <Image
@@ -348,6 +399,147 @@ export default function Home() {
               </a>
             </div>
           </div>
+        </div>
+        {/* ここから個人開発（AIエージェント向けツールなど）のカードを4つ並べます。書き方は上の商業版カードと同じです。 */}
+        {/* カード全体の箱 */}
+        <div className="card bg-base-300 shadow-xl lg:card-side">
+          {/* 文章の箱（画像なし） */}
+          <div className="card-body">
+            {/* 見出し */}
+            <h2 className="card-title">skill-marketplace-template</h2>
+            {/* バッジ */}
+            <div className="badge badge-secondary">ぷらいべーと開発</div>
+            {/* 段落の開始 */}
+            <p className="text-sm">
+              {/* 表示する文章 */}
+              Claude Code・Copilot CLI・Codex CLI・OpenCode で使える Agent Skills の配布リポジトリです。画像・動画生成のプロンプト作成や漫画のコマ割り設計、PRの構文コメントなどのスキルを公開しています。
+              {/* 段落を閉じる */}
+            </p>
+            {/* ボタンの箱 */}
+            <div className="card-actions justify-end">
+              {/* リンクの開始タグ（下の > の行まで） */}
+              <a
+                /* リンク先のURL */
+                href="https://github.com/kght6123/skill-marketplace-template"
+                /* ボタンのクラス */
+                className="btn btn-neutral btn-outline btn-xs"
+                /* 新しいタブで開く */
+                target="_blank"
+              >
+                {/* アイコンを埋め込み＋ボタンの文字 */}
+                {linkIcon}GitHub
+                {/* リンクを閉じる */}
+              </a>
+              {/* ボタンの箱を閉じる */}
+            </div>
+            {/* 文章の箱を閉じる */}
+          </div>
+          {/* カード全体を閉じる */}
+        </div>
+        {/* カード全体の箱 */}
+        <div className="card bg-base-300 shadow-xl lg:card-side">
+          {/* 文章の箱（画像なし） */}
+          <div className="card-body">
+            {/* 見出し */}
+            <h2 className="card-title">ai-kanban-terminal</h2>
+            {/* バッジ */}
+            <div className="badge badge-secondary">ぷらいべーと開発</div>
+            {/* 段落の開始 */}
+            <p className="text-sm">
+              {/* 表示する文章 */}
+              ブラウザで動くターミナルです。xterm.js・node-pty・Socket.IO を使い、npx コマンド1つで起動できます。WCAG 2.2 を意識したアクセシブルな作りにしています。
+              {/* 段落を閉じる */}
+            </p>
+            {/* ボタンの箱 */}
+            <div className="card-actions justify-end">
+              {/* リンクの開始タグ（下の > の行まで） */}
+              <a
+                /* リンク先のURL */
+                href="https://github.com/kght6123/ai-kanban-terminal"
+                /* ボタンのクラス */
+                className="btn btn-neutral btn-outline btn-xs"
+                /* 新しいタブで開く */
+                target="_blank"
+              >
+                {/* アイコンを埋め込み＋ボタンの文字 */}
+                {linkIcon}GitHub
+                {/* リンクを閉じる */}
+              </a>
+              {/* ボタンの箱を閉じる */}
+            </div>
+            {/* 文章の箱を閉じる */}
+          </div>
+          {/* カード全体を閉じる */}
+        </div>
+        {/* カード全体の箱 */}
+        <div className="card bg-base-300 shadow-xl lg:card-side">
+          {/* 文章の箱（画像なし） */}
+          <div className="card-body">
+            {/* 見出し */}
+            <h2 className="card-title">tailwind-qr-playground</h2>
+            {/* バッジ */}
+            <div className="badge badge-secondary">ぷらいべーと開発</div>
+            {/* 段落の開始 */}
+            <p className="text-sm">
+              {/* 表示する文章 */}
+              サーバーに保存しない Tailwind CSS のプレイグラウンドです。コードを複数のQRコードに分けて読み取り、1枚のQRシート画像に書き出せます。
+              {/* 段落を閉じる */}
+            </p>
+            {/* ボタンの箱 */}
+            <div className="card-actions justify-end">
+              {/* リンクの開始タグ（下の > の行まで） */}
+              <a
+                /* リンク先のURL */
+                href="https://github.com/kght6123/tailwind-qr-playground"
+                /* ボタンのクラス */
+                className="btn btn-neutral btn-outline btn-xs"
+                /* 新しいタブで開く */
+                target="_blank"
+              >
+                {/* アイコンを埋め込み＋ボタンの文字 */}
+                {linkIcon}GitHub
+                {/* リンクを閉じる */}
+              </a>
+              {/* ボタンの箱を閉じる */}
+            </div>
+            {/* 文章の箱を閉じる */}
+          </div>
+          {/* カード全体を閉じる */}
+        </div>
+        {/* カード全体の箱 */}
+        <div className="card bg-base-300 shadow-xl lg:card-side">
+          {/* 文章の箱（画像なし） */}
+          <div className="card-body">
+            {/* 見出し */}
+            <h2 className="card-title">claude-security-weekly-scan</h2>
+            {/* バッジ */}
+            <div className="badge badge-secondary">ぷらいべーと開発</div>
+            {/* 段落の開始 */}
+            <p className="text-sm">
+              {/* 表示する文章 */}
+              Claude Security プラグインで週ごとに差分をスキャンし、Issue・修正PR・Slack通知までを行う GitHub Action です。
+              {/* 段落を閉じる */}
+            </p>
+            {/* ボタンの箱 */}
+            <div className="card-actions justify-end">
+              {/* リンクの開始タグ（下の > の行まで） */}
+              <a
+                /* リンク先のURL */
+                href="https://github.com/kght6123/claude-security-weekly-scan"
+                /* ボタンのクラス */
+                className="btn btn-neutral btn-outline btn-xs"
+                /* 新しいタブで開く */
+                target="_blank"
+              >
+                {/* アイコンを埋め込み＋ボタンの文字 */}
+                {linkIcon}GitHub
+                {/* リンクを閉じる */}
+              </a>
+              {/* ボタンの箱を閉じる */}
+            </div>
+            {/* 文章の箱を閉じる */}
+          </div>
+          {/* カード全体を閉じる */}
         </div>
         <div className="card bg-base-300 shadow-xl lg:card-side">
           <figure>
@@ -1033,7 +1225,7 @@ export default function Home() {
         <div className="space-y-2 rounded bg-base-content p-4 drop-shadow">
           <iframe
             src="https://speakerdeck.com/player/488cdc518eab47c28dc6e95c2ce62be7?slide=1"
-            title="新規社内システムのモダンなフロントエンド開発について 〜開発の高速化でDXを促進！〜"
+            title="新規社内システムのモダンなフロントエンド開発について 〜開発の高速化でDXを促進！〜"
             className="h-80 w-full"
             allowFullScreen={true}
           ></iframe>
@@ -1044,7 +1236,7 @@ export default function Home() {
         <div className="space-y-2 rounded bg-base-content p-4 drop-shadow">
           <iframe
             src="https://speakerdeck.com/player/ef9a5d3f8ca349298557920a5efc8ea9?slide=1"
-            title="Webページの更新を検知するツールを作った話"
+            title="Webページの更新を検知するツールを作った話"
             className="h-80 w-full"
             allowFullScreen={true}
           ></iframe>

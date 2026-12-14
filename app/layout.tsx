@@ -5,7 +5,8 @@ import Image from "next/image";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  description: "kght6123こと、古賀広隆のポートフィリオです。（2023年9月）",
+  // metadata はページの情報をまとめたオブジェクトで、「キー: 値,」の形で項目を並べます。description は検索結果などに出る説明文で、値は " で囲んだ文字列です（// から行末まではTypeScriptのコメント）。
+  description: "kght6123こと、古賀広隆のポートフォリオです。（2026年12月更新）",
   title: "Hirotaka Koga's portfolio.",
 };
 
@@ -182,11 +183,13 @@ export default function RootLayout({
           <nav>
             <div className="grid grid-flow-col gap-4">
               <a
-                href="https://twitter.com/kght6123"
+                /* href="..." はリンク先のURLを指定する属性です。開始タグの属性の並びの中では、このようにスラッシュとアスタリスクのコメントを書けます。 */
+                href="https://x.com/kght6123"
                 rel="noopener noreferrer"
                 target="_blank"
               >
-                {/* Twitter */}
+                {/* タグの間（子要素の位置）でのコメントは、波かっこで囲んだJSXのコメントで書きます。画面には出ません。 */}
+                {/* X（旧Twitter） */}
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
                   className="fill-current"
@@ -198,7 +201,8 @@ export default function RootLayout({
                 </svg>
               </a>
               <a
-                href="https://www.facebook.com/jp.ne.sakura.sticky/"
+                /* リンク先のURL（GitHubのプロフィール） */
+                href="https://github.com/kght6123"
                 rel="noopener noreferrer"
                 target="_blank"
               >
@@ -236,7 +240,8 @@ export default function RootLayout({
             </div>
           </nav>
           <aside>
-            <p>Copyright © 2023 - All right reserved by kght6123.</p>
+            {/* <p> は段落のタグで、タグの間の文字がそのまま表示されます。 */}
+            <p>Copyright © 2023-2026 - All rights reserved by kght6123.</p>
           </aside>
         </footer>
       </body>
