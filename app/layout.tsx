@@ -51,29 +51,16 @@ export default function RootLayout({
                   </svg>
                 </a>
               </li>
-              <li tabIndex={0}>
-                <details>
-                  <summary className="link hover:bg-base-content hover:text-neutral-content">
-                    目次
-                  </summary>
-                  <ul className="p-2">
-                    <li>
-                      <a className="link text-base-content" href="#history">
-                        主に携わったプロジェクトの一覧
-                      </a>
-                    </li>
-                    <li>
-                      <a className="link text-base-content" href="#results">
-                        個人開発などの実績の一覧
-                      </a>
-                    </li>
-                    <li>
-                      <a className="link text-base-content" href="#skills">
-                        業務スキルの一覧
-                      </a>
-                    </li>
-                  </ul>
-                </details>
+              {/* <li>: リストの1項目（目次をやめて、実績へのリンク1つにした） */}
+              <li>
+                <a
+                  className="hover:bg-base-content hover:text-neutral-content"
+                  /* href: ページ内の #results へ移動 */
+                  href="#results"
+                >
+                  {/* 表示する文字 */}
+                  実績
+                </a>
               </li>
               <li>
                 <a
@@ -106,7 +93,8 @@ export default function RootLayout({
                 className="card dropdown-content card-compact z-[1] mt-3 w-64 bg-base-100 p-4 text-sm text-base-content shadow"
                 tabIndex={0}
               >
-                このサイトはkght6123こと、古賀広隆のポートフィリオです。技術書典などにて、げぐはつ書房として活動しています。
+                {/* JSXのテキスト: 誤字「ポートフィリオ」を「ポートフォリオ」に直した */}
+                このサイトはkght6123こと、古賀広隆のポートフォリオです。技術書典などにて、げぐはつ書房として活動しています。
                 <br />
                 このサイトはNext.jsのAppRouterで構築されています。
                 <br />
