@@ -1225,7 +1225,7 @@ export default function Home() {
         <div className="space-y-2 rounded bg-base-content p-4 drop-shadow">
           <iframe
             src="https://speakerdeck.com/player/488cdc518eab47c28dc6e95c2ce62be7?slide=1"
-            title="新規社内システムのモダンなフロントエンド開発について 〜開発の高速化でを促進！〜"
+            title="新規社内システムのモダンなフロントエンド開発について 〜開発の高速化でDXを促進！〜"
             className="h-80 w-full"
             allowFullScreen={true}
           ></iframe>
