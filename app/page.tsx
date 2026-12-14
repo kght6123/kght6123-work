@@ -37,7 +37,7 @@ export default function Home() {
               Webフロントエンドの開発が好きな二児の父です。最近は、TypeScriptやReact、Next.js、Tailwind
               CSSなどを中心に使っています。
               {/* JSXでは、タグの間に直接書いた文字はそのまま画面に出る文章（テキスト）になります。行をまたいで書いても、JSXは行と行の間の改行を取り除くので、前の文とスペースなしでつながります。どちらの文も同じ <p> の中にあるので、1つの段落として表示されます。（この行のように波かっこ＋スラッシュとアスタリスクで囲んだ部分は、画面に出ないJSXのコメントです。） */}
-              また、Claude CodeなどAIコーディングエージェント向けのツール（Agent Skills、ターミナルツール、コードレビューの仕組み）も作っています。
+              また、Claude CodeなどAIコーディングエージェント向けのツール（Agent Skillsなど）も作っています。
             </p>
             {/* className: chat-start で吹き出しを左寄せにする（残り1つなので右寄せをやめた） */}
             <div className="chat chat-start">
@@ -48,7 +48,8 @@ export default function Home() {
                   target="_blank"
                 >
                   {linkIcon}
-                  技術書典11〜16へ参加、個人で技術同人誌をいくつか頒布。
+                  {/* 吹き出しの文章。参加した回を21まで更新 */}
+                  技術書典11〜21へ参加、個人で技術同人誌をいくつか頒布。
                 </a>
               </div>
             </div>
@@ -80,12 +81,123 @@ export default function Home() {
         className="carousel-item grid grid-cols-1 gap-4 bg-secondary-content p-4 pt-28 md:grid-cols-2 xl:grid-cols-3"
         id="results"
       >
+        {/* ここから技術書典17〜21の新刊のカードです（表紙画像はまだないので文字だけ） */}
+        {/* 新しい本ほど先に表示したいので、技術書典21 → 18 → 17 の順に書きます。JSXでは、書いた順番がそのまま画面に並ぶ順番になります。 */}
+        {/* カード全体の箱（書き方は下の商業版カードと同じ） */}
+        <div className="card bg-base-300 shadow-xl lg:card-side">
+          {/* 文章の箱（画像なし） */}
+          <div className="card-body">
+            {/* 見出し */}
+            <h2 className="card-title">Tailwind CSS v4 まとめ Advanced！新世界へ</h2>
+            {/* バッジ（頒布したイベント） */}
+            <div className="badge badge-secondary">技術書典21</div>
+            {/* 段落の開始 */}
+            <p className="text-sm">
+              {/* 表示する文章。文章の中の「」は、JSXでもただの文字としてそのまま表示されます。 */}
+              既刊「Tailwind CSS まとめ 2nd Edition」をTailwind CSS v4前提で全面的に改訂した第三版です。CSSファーストの書き方やv3からの移行、AIが書いたコードとの付き合い方も扱っています。
+              {/* 段落を閉じる */}
+            </p>
+            {/* ボタンの箱 */}
+            <div className="card-actions justify-end">
+              {/* リンクの開始タグ（下の > の行まで） */}
+              <a
+                /* リンク先のURL（BOOTHの商品ページ） */
+                href="https://booth.pm/ja/items/3039023"
+                /* ボタンのクラス */
+                className="btn btn-neutral btn-outline btn-xs"
+                /* 新しいタブで開く */
+                target="_blank"
+              >
+                {/* アイコンを埋め込み＋ボタンの文字 */}
+                {linkIcon}Booth
+                {/* リンクを閉じる */}
+              </a>
+              {/* ボタンの箱を閉じる */}
+            </div>
+            {/* 文章の箱を閉じる */}
+          </div>
+          {/* カード全体を閉じる */}
+        </div>
+        {/* カード全体の箱 */}
+        <div className="card bg-base-300 shadow-xl lg:card-side">
+          {/* 文章の箱（画像なし） */}
+          <div className="card-body">
+            {/* 見出し */}
+            <h2 className="card-title">なぜ、そのコードをAIに任せてはいけないのか？</h2>
+            {/* バッジ */}
+            <div className="badge badge-secondary">技術書典18</div>
+            {/* 段落の開始 */}
+            <p className="text-sm">
+              {/* 表示する文章 */}
+              プログラミングで生成AIを使うときの限界や落とし穴（文脈の理解、ハルシネーション、創造性への影響）を掘り下げた本です。PDFは無料で配布しています。
+              {/* 段落を閉じる */}
+            </p>
+            {/* ボタンの箱 */}
+            <div className="card-actions justify-end">
+              {/* リンクの開始タグ（下の > の行まで） */}
+              <a
+                /* リンク先のURL */
+                href="https://booth.pm/ja/items/6988322"
+                /* ボタンのクラス */
+                className="btn btn-neutral btn-outline btn-xs"
+                /* 新しいタブで開く */
+                target="_blank"
+              >
+                {/* アイコンを埋め込み＋ボタンの文字 */}
+                {linkIcon}Booth
+                {/* リンクを閉じる */}
+              </a>
+              {/* ボタンの箱を閉じる */}
+            </div>
+            {/* 文章の箱を閉じる */}
+          </div>
+          {/* カード全体を閉じる */}
+        </div>
+        {/* カード全体の箱 */}
+        <div className="card bg-base-300 shadow-xl lg:card-side">
+          {/* 文章の箱（画像なし） */}
+          <div className="card-body">
+            {/* 見出し。タイトルが長いので、開始タグと終了タグを別の行に分けて書きます。 */}
+            <h2 className="card-title">
+              未来を創るアクセシビリティ React Aria究極ガイド 〜全ての開発者が押さえるべきヘッドレスUIの最前線〜
+              {/* 見出しを閉じる */}
+            </h2>
+            {/* バッジ */}
+            <div className="badge badge-secondary">技術書典17</div>
+            {/* 段落の開始 */}
+            <p className="text-sm">
+              {/* 表示する文章 */}
+              AdobeのReact AriaでアクセシブルなUIを作るための基本と考え方、日本のWebアクセシビリティの状況をまとめた本です。
+              {/* 段落を閉じる */}
+            </p>
+            {/* ボタンの箱 */}
+            <div className="card-actions justify-end">
+              {/* リンクの開始タグ（下の > の行まで） */}
+              <a
+                /* リンク先のURL */
+                href="https://booth.pm/ja/items/6238256"
+                /* ボタンのクラス */
+                className="btn btn-neutral btn-outline btn-xs"
+                /* 新しいタブで開く */
+                target="_blank"
+              >
+                {/* アイコンを埋め込み＋ボタンの文字 */}
+                {linkIcon}Booth
+                {/* リンクを閉じる */}
+              </a>
+              {/* ボタンの箱を閉じる */}
+            </div>
+            {/* 文章の箱を閉じる */}
+          </div>
+          {/* カード全体を閉じる */}
+        </div>
         <div className="card bg-base-300 shadow-xl lg:card-side">
           <figure>
             <Image
               alt="VivlioStyleとRehype/RemarkではじめるCSS組版による同人誌制作!!の表紙"
               className="!static !max-h-40 object-cover"
-              src="vivliostyle-rehype-remark.png"
+              /* next/image のローカル画像は public フォルダーからの絶対パスなので先頭に / が必要（なかったので表紙が表示されていなかった） */
+              src="/vivliostyle-rehype-remark.png"
               fill
             />
           </figure>
@@ -93,7 +205,8 @@ export default function Home() {
             <h2 className="card-title">
               VivlioStyleとRehype/RemarkではじめるCSS組版による同人誌制作!!
             </h2>
-            <div className="badge badge-secondary">技術書典15</div>
+            {/* バッジ。BOOTHでは技術書典16の本なので16に直す */}
+            <div className="badge badge-secondary">技術書典16</div>
             <p className="text-sm">
               VivlioStyle Viewerと Remark・Rehype
               を利用して、筆者が考える魅力的な同人誌を効率よく作成するためのノウハウをまとめた本になります。
@@ -121,7 +234,8 @@ export default function Home() {
             <Image
               alt="Next.jsとTailwind CSSで始めるWebアプリケーション開発!!の表紙"
               className="!static !max-h-40 object-cover"
-              src="nextjs-tailwindcss.jpg"
+              /* 上と同じ理由で、先頭に / を付けて public フォルダーからの絶対パスにする */
+              src="/nextjs-tailwindcss.jpg"
               fill
             />
           </figure>
@@ -285,7 +399,7 @@ export default function Home() {
             </div>
           </div>
         </div>
-        {/* ここから個人開発（AIエージェント向けツールなど）のカードを4つ並べます。書き方は上の商業版カードと同じです。 */}
+        {/* ここから個人開発（AIエージェント向けツールなど）の新しいカードを2つ並べます（その後ろは以前からある個人開発のカード）。書き方は上の商業版カードと同じです。 */}
         {/* カード全体の箱 */}
         <div className="card bg-base-300 shadow-xl lg:card-side">
           {/* 文章の箱（画像なし） */}
@@ -326,41 +440,6 @@ export default function Home() {
           {/* 文章の箱（画像なし） */}
           <div className="card-body">
             {/* 見出し */}
-            <h2 className="card-title">ai-kanban-terminal</h2>
-            {/* バッジ */}
-            <div className="badge badge-secondary">ぷらいべーと開発</div>
-            {/* 段落の開始 */}
-            <p className="text-sm">
-              {/* 表示する文章 */}
-              ブラウザで動くターミナルです。xterm.js・node-pty・Socket.IO を使い、npx コマンド1つで起動できます。WCAG 2.2 を意識したアクセシブルな作りにしています。
-              {/* 段落を閉じる */}
-            </p>
-            {/* ボタンの箱 */}
-            <div className="card-actions justify-end">
-              {/* リンクの開始タグ（下の > の行まで） */}
-              <a
-                /* リンク先のURL */
-                href="https://github.com/kght6123/ai-kanban-terminal"
-                /* ボタンのクラス */
-                className="btn btn-neutral btn-outline btn-xs"
-                /* 新しいタブで開く */
-                target="_blank"
-              >
-                {/* アイコンを埋め込み＋ボタンの文字 */}
-                {linkIcon}GitHub
-                {/* リンクを閉じる */}
-              </a>
-              {/* ボタンの箱を閉じる */}
-            </div>
-            {/* 文章の箱を閉じる */}
-          </div>
-          {/* カード全体を閉じる */}
-        </div>
-        {/* カード全体の箱 */}
-        <div className="card bg-base-300 shadow-xl lg:card-side">
-          {/* 文章の箱（画像なし） */}
-          <div className="card-body">
-            {/* 見出し */}
             <h2 className="card-title">tailwind-qr-playground</h2>
             {/* バッジ */}
             <div className="badge badge-secondary">ぷらいべーと開発</div>
@@ -376,41 +455,6 @@ export default function Home() {
               <a
                 /* リンク先のURL */
                 href="https://github.com/kght6123/tailwind-qr-playground"
-                /* ボタンのクラス */
-                className="btn btn-neutral btn-outline btn-xs"
-                /* 新しいタブで開く */
-                target="_blank"
-              >
-                {/* アイコンを埋め込み＋ボタンの文字 */}
-                {linkIcon}GitHub
-                {/* リンクを閉じる */}
-              </a>
-              {/* ボタンの箱を閉じる */}
-            </div>
-            {/* 文章の箱を閉じる */}
-          </div>
-          {/* カード全体を閉じる */}
-        </div>
-        {/* カード全体の箱 */}
-        <div className="card bg-base-300 shadow-xl lg:card-side">
-          {/* 文章の箱（画像なし） */}
-          <div className="card-body">
-            {/* 見出し */}
-            <h2 className="card-title">claude-security-weekly-scan</h2>
-            {/* バッジ */}
-            <div className="badge badge-secondary">ぷらいべーと開発</div>
-            {/* 段落の開始 */}
-            <p className="text-sm">
-              {/* 表示する文章 */}
-              Claude Security プラグインで週ごとに差分をスキャンし、Issue・修正PR・Slack通知までを行う GitHub Action です。
-              {/* 段落を閉じる */}
-            </p>
-            {/* ボタンの箱 */}
-            <div className="card-actions justify-end">
-              {/* リンクの開始タグ（下の > の行まで） */}
-              <a
-                /* リンク先のURL */
-                href="https://github.com/kght6123/claude-security-weekly-scan"
                 /* ボタンのクラス */
                 className="btn btn-neutral btn-outline btn-xs"
                 /* 新しいタブで開く */
@@ -566,7 +610,7 @@ export default function Home() {
         <div className="space-y-2 rounded bg-base-content p-4 drop-shadow">
           <iframe
             src="https://speakerdeck.com/player/488cdc518eab47c28dc6e95c2ce62be7?slide=1"
-            title="新規社内システムのモダンなフロントエンド開発について 〜開発の高速化でDXを促進！〜"
+            title="新規社内システムのモダンなフロントエンド開発について 〜開発の高速化でDXを促進！〜"
             className="h-80 w-full"
             allowFullScreen={true}
           ></iframe>
@@ -577,7 +621,7 @@ export default function Home() {
         <div className="space-y-2 rounded bg-base-content p-4 drop-shadow">
           <iframe
             src="https://speakerdeck.com/player/ef9a5d3f8ca349298557920a5efc8ea9?slide=1"
-            title="Webページの更新を検知するツールを作った話"
+            title="Webページの更新を検知するツールを作った話"
             className="h-80 w-full"
             allowFullScreen={true}
           ></iframe>
