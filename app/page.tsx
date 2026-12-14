@@ -103,10 +103,10 @@ export default function Home() {
             <div className="card-actions justify-end">
               {/* リンクの開始タグ（下の > の行まで） */}
               <a
+                /* ボタンのクラス（ESLintのルールで、長い属性ほど先に書く決まりなので href より前に置く） */
+                className="btn btn-neutral btn-outline btn-xs"
                 /* リンク先のURL（BOOTHの商品ページ） */
                 href="https://booth.pm/ja/items/3039023"
-                /* ボタンのクラス */
-                className="btn btn-neutral btn-outline btn-xs"
                 /* 新しいタブで開く */
                 target="_blank"
               >
@@ -138,10 +138,10 @@ export default function Home() {
             <div className="card-actions justify-end">
               {/* リンクの開始タグ（下の > の行まで） */}
               <a
+                /* ボタンのクラス（長い属性を先に書く） */
+                className="btn btn-neutral btn-outline btn-xs"
                 /* リンク先のURL */
                 href="https://booth.pm/ja/items/6988322"
-                /* ボタンのクラス */
-                className="btn btn-neutral btn-outline btn-xs"
                 /* 新しいタブで開く */
                 target="_blank"
               >
@@ -176,10 +176,10 @@ export default function Home() {
             <div className="card-actions justify-end">
               {/* リンクの開始タグ（下の > の行まで） */}
               <a
+                /* ボタンのクラス（長い属性を先に書く） */
+                className="btn btn-neutral btn-outline btn-xs"
                 /* リンク先のURL */
                 href="https://booth.pm/ja/items/6238256"
-                /* ボタンのクラス */
-                className="btn btn-neutral btn-outline btn-xs"
                 /* 新しいタブで開く */
                 target="_blank"
               >
