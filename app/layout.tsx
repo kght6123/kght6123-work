@@ -5,7 +5,8 @@ import Image from "next/image";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  description: "kght6123こと、古賀広隆のポートフィリオです。（2023年9月）",
+  // metadata はページの情報をまとめたオブジェクトで、「キー: 値,」の形で項目を並べます。description は検索結果などに出る説明文で、値は " で囲んだ文字列です（// から行末まではTypeScriptのコメント）。
+  description: "kght6123こと、古賀広隆のポートフォリオです。（2026年12月更新）",
   title: "Hirotaka Koga's portfolio.",
 };
 
@@ -50,29 +51,16 @@ export default function RootLayout({
                   </svg>
                 </a>
               </li>
-              <li tabIndex={0}>
-                <details>
-                  <summary className="link hover:bg-base-content hover:text-neutral-content">
-                    目次
-                  </summary>
-                  <ul className="p-2">
-                    <li>
-                      <a className="link text-base-content" href="#history">
-                        主に携わったプロジェクトの一覧
-                      </a>
-                    </li>
-                    <li>
-                      <a className="link text-base-content" href="#results">
-                        個人開発などの実績の一覧
-                      </a>
-                    </li>
-                    <li>
-                      <a className="link text-base-content" href="#skills">
-                        業務スキルの一覧
-                      </a>
-                    </li>
-                  </ul>
-                </details>
+              {/* <li>: リストの1項目（目次をやめて、実績へのリンク1つにした） */}
+              <li>
+                <a
+                  className="hover:bg-base-content hover:text-neutral-content"
+                  /* href: ページ内の #results へ移動 */
+                  href="#results"
+                >
+                  {/* 表示する文字 */}
+                  実績
+                </a>
               </li>
               <li>
                 <a
@@ -105,7 +93,8 @@ export default function RootLayout({
                 className="card dropdown-content card-compact z-[1] mt-3 w-64 bg-base-100 p-4 text-sm text-base-content shadow"
                 tabIndex={0}
               >
-                このサイトはkght6123こと、古賀広隆のポートフィリオです。技術書典などにて、げぐはつ書房として活動しています。
+                {/* JSXのテキスト: 誤字「ポートフィリオ」を「ポートフォリオ」に直した */}
+                このサイトはkght6123こと、古賀広隆のポートフォリオです。技術書典などにて、げぐはつ書房として活動しています。
                 <br />
                 このサイトはNext.jsのAppRouterで構築されています。
                 <br />
@@ -182,11 +171,13 @@ export default function RootLayout({
           <nav>
             <div className="grid grid-flow-col gap-4">
               <a
-                href="https://twitter.com/kght6123"
+                /* href="..." はリンク先のURLを指定する属性です。開始タグの属性の並びの中では、このようにスラッシュとアスタリスクのコメントを書けます。 */
+                href="https://x.com/kght6123"
                 rel="noopener noreferrer"
                 target="_blank"
               >
-                {/* Twitter */}
+                {/* タグの間（子要素の位置）でのコメントは、波かっこで囲んだJSXのコメントで書きます。画面には出ません。 */}
+                {/* X（旧Twitter） */}
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
                   className="fill-current"
@@ -198,7 +189,8 @@ export default function RootLayout({
                 </svg>
               </a>
               <a
-                href="https://www.facebook.com/jp.ne.sakura.sticky/"
+                /* リンク先のURL（GitHubのプロフィール） */
+                href="https://github.com/kght6123"
                 rel="noopener noreferrer"
                 target="_blank"
               >
@@ -217,26 +209,12 @@ export default function RootLayout({
                   />
                 </svg>
               </a>
-              <a
-                href="https://www.facebook.com/jp.ne.sakura.sticky/"
-                rel="noopener noreferrer"
-                target="_blank"
-              >
-                {/* Facebook */}
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  className="fill-current"
-                  viewBox="0 0 24 24"
-                  height="24"
-                  width="24"
-                >
-                  <path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"></path>
-                </svg>
-              </a>
+              {/* Facebookへのリンクは不要になったので削除 */}
             </div>
           </nav>
           <aside>
-            <p>Copyright © 2023 - All right reserved by kght6123.</p>
+            {/* <p> は段落のタグで、タグの間の文字がそのまま表示されます。 */}
+            <p>Copyright © 2023-2026 - All rights reserved by kght6123.</p>
           </aside>
         </footer>
       </body>
