@@ -95,6 +95,8 @@ export default function Home() {
             <p className="text-sm">
               {/* 表示する文章。文章の中の「」は、JSXでもただの文字としてそのまま表示されます。 */}
               既刊「Tailwind CSS まとめ 2nd Edition」をTailwind CSS v4前提で全面的に改訂した第三版です。CSSファーストの書き方やv3からの移行、AIが書いたコードとの付き合い方も扱っています。
+              {/* 段落に一文を追加（v4版はKindle版がないことを伝える） */}
+              v4版はBOOTHのみで頒布しています（Kindle版はありません）。
               {/* 段落を閉じる */}
             </p>
             {/* ボタンの箱 */}
@@ -283,6 +285,8 @@ export default function Home() {
               の推し理由を語る本」をベースに、第一版の「Tailwind CSS
               まとめ」の構成やデザインを改善し、本の内容も全体的に現在の最新の
               Tailwind 3.0 ベースにした本です。
+              {/* 段落に一文を追加（Kindle版はv3のままと伝える） */}
+              Kindle版はこのv3の内容のままです。最新のv4版はBOOTHで頒布しています。
             </p>
             <div className="card-actions justify-end">
               <a
@@ -292,19 +296,14 @@ export default function Home() {
               >
                 {linkIcon}技術書典
               </a>
-              <a
-                className="btn btn-neutral  btn-outline btn-xs"
-                href="https://kght6123.booth.pm/items/3039023"
-                target="_blank"
-              >
-                {linkIcon}Booth
-              </a>
+              {/* Boothのリンクはv4版の商品ページになったので削除 */}
               <a
                 className="btn btn-neutral  btn-outline btn-xs"
                 href="https://www.amazon.co.jp/dp/B0BFHZG1QK"
                 target="_blank"
               >
-                {linkIcon}Amazon
+                {/* ボタンの文字にKindle版と明記 */}
+                {linkIcon}Amazon（Kindle版）
               </a>
             </div>
           </div>
@@ -322,6 +321,8 @@ export default function Home() {
             <p className="text-sm">
               {/* タグの間に書いた文字は、そのまま文章として表示。 */}
               技術書典で頒布した同人誌「Tailwind CSS まとめ」の商業版です。インプレスR&Dの技術の泉シリーズとして、カラー製本で刊行されました。
+              {/* 段落に一文を追加（もとになったバージョン） */}
+              内容はTailwind CSS v3をもとにしています。
               {/* 下の </p> で段落を閉じます。 */}
             </p>
             {/* ボタンを並べる箱。className でクラス指定。 */}
@@ -610,7 +611,7 @@ export default function Home() {
         <div className="space-y-2 rounded bg-base-content p-4 drop-shadow">
           <iframe
             src="https://speakerdeck.com/player/488cdc518eab47c28dc6e95c2ce62be7?slide=1"
-            title="新規社内システムのモダンなフロントエンド開発について 〜開発の高速化でDXを促進！〜"
+            title="新規社内システムのモダンなフロントエンド開発について 〜開発の高速化でDXを促進！〜"
             className="h-80 w-full"
             allowFullScreen={true}
           ></iframe>
@@ -621,7 +622,7 @@ export default function Home() {
         <div className="space-y-2 rounded bg-base-content p-4 drop-shadow">
           <iframe
             src="https://speakerdeck.com/player/ef9a5d3f8ca349298557920a5efc8ea9?slide=1"
-            title="Webページの更新を検知するツールを作った話"
+            title="Webページの更新を検知するツールを作った話"
             className="h-80 w-full"
             allowFullScreen={true}
           ></iframe>
