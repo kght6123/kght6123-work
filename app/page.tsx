@@ -406,7 +406,7 @@ export default function Home() {
           {/* 文章の箱（画像なし） */}
           <div className="card-body">
             {/* 見出し */}
-            <h2 className="card-title">skill-marketplace-template</h2>
+            <h2 className="card-title">kght6123-skills</h2>
             {/* バッジ */}
             <div className="badge badge-secondary">ぷらいべーと開発</div>
             {/* 段落の開始 */}
@@ -420,7 +420,7 @@ export default function Home() {
               {/* リンクの開始タグ（下の > の行まで） */}
               <a
                 /* リンク先のURL */
-                href="https://github.com/kght6123/skill-marketplace-template"
+                href="https://github.com/kght6123/kght6123-skills"
                 /* ボタンのクラス */
                 className="btn btn-neutral btn-outline btn-xs"
                 /* 新しいタブで開く */
